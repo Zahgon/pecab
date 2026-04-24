@@ -44772,25 +44772,20 @@ class CharacterDefinition(object):
 
     @staticmethod
     def get_character_class(ch):
-        return character_category_map(ch)
+        pass
 
     @staticmethod
     def is_invoke(ch):
-        return invoke_map[character_category_map(ch)]
+        pass
 
     @staticmethod
     def is_group(ch):
-        return group_map[character_category_map(ch)]
+        pass
 
     @staticmethod
     def is_hangul(ch):
-        if 0xAC00 < ord(ch) < 0xD7A3:
-            return True
-        return False
+        pass
 
     @staticmethod
     def has_coda(ch):
-        if ((ord(ch) - 0xAC00) % 0x001C) == 0:
-            return False
-        else:
-            return True
+        pass

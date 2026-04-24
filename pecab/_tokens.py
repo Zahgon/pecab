@@ -88,4 +88,4 @@ class TokenAttributes(object):
         self.dict_types = []
 
     def get(self):
-        return self.__dict__
+        pass
